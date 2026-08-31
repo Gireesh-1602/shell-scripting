@@ -1,0 +1,35 @@
+HTTP/1.1 302 Found
+Date: Sun, 23 Aug 2026 09:24:24 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
+Location: https://company.ai/
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1Z8Q9GDwSA2Py5Fa3tsy9xo78uI2WU8Wc%2FYYfoX6CpwaSn2tx%2BZ8N7TWcRxSd9J%2F2Rpz77kxBvFIhNTOIttdqK52ETLe%2F56RDQyZORXfTXYqIl%2FhNr%2BixeCr"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a2f910620ff5fd8b-SIN
+
+HTTP/1.1 301 Moved Permanently
+Content-Type: application/binary
+X-Content-Type-Options: nosniff
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Sun, 23 Aug 2026 09:24:24 GMT
+Location: https://youtube.com/
+Content-Length: 0
+Server: ESF
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+
+HTTP/1.1 301 Moved Permanently
+Location: http://www.google.com/
+Content-Type: text/html; charset=UTF-8
+Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-Vc1t1ieOBm5fLcO_nwUBAw' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+Date: Sun, 23 Aug 2026 09:24:24 GMT
+Expires: Tue, 22 Sep 2026 09:24:24 GMT
+Cache-Control: public, max-age=2592000
+Server: gws
+Content-Length: 219
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+
