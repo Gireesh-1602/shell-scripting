@@ -1,6 +1,6 @@
 #!/bin/bash
-
-set -Eeuo pipefail
+#added comments
+set -euo pipefail
 
 log_info() {
     echo "[INFO] $(date '+%F %T') - $1"
